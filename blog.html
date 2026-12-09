@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Studio notes and a place to share your own dessert experiences.">
+  <title>K-tamis Dessert Studio | Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header>
+    <div class="bar">
+      <a class="logo" href="index.html"><svg viewBox="8 6 84 84" aria-hidden="true"><path d="M22 54C20 36 34 34 37 30c1-14 25-14 26 0 4 4 17 6 15 24Z" fill="#deb5b0"/><circle cx="50" cy="17" r="8" fill="var(--color-primary)"/><path d="M10 54h80c-2 22-18 34-40 34S12 76 10 54Z" fill="var(--color-text)"/></svg>K-tamis</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="recipes.html">RECIPES</a></li>
+          <li><a href="budgettips.html">BUDGET TIPS</a></li>
+          <li><a href="blog.html" aria-current="page">BLOG</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contacts.html">CONTACTS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="container">
+      <section aria-labelledby="page-title">
+        <h1 id="page-title">From your kitchen</h1>
+        <p class="lead">Read notes from the studio, then share how your own bake turned out.</p>
+        <div class="blog">
+          <form id="post-form" class="card" action="#" method="post" novalidate>
+            <h2>Share your bake</h2>
+            <label for="post-name">Display name</label>
+            <input type="text" id="post-name" name="name" maxlength="40" autocomplete="nickname">
+
+            <label for="post-title">Title</label>
+            <input type="text" id="post-title" name="title" maxlength="80">
+
+            <label for="post-story">Your experience</label>
+            <textarea id="post-story" name="story" rows="5" maxlength="1500" placeholder="What did you make? How did it turn out?"></textarea>
+
+            <button type="submit" class="btn">Post</button>
+            <p class="muted" id="post-note" role="status"></p>
+            <p class="muted small">Posts are saved in this browser only.</p>
+          </form>
+
+          <div class="posts">
+            <h2>Latest posts</h2>
+            <div id="my-posts"></div>
+          <article class="post">
+            <p class="meta">Studio note</p>
+            <h3>Why we freeze the milk flat</h3>
+            <p>Pour the milk mixture into a zip bag and lay it flat in the freezer. A thin slab freezes evenly and breaks up into fluffy snow in a blender, with no shaved ice machine needed.</p>
+          </article>
+          <article class="post">
+            <p class="meta">Studio note</p>
+            <h3>A gentler way to make dalgona</h3>
+            <p>Keep the heat low and stir the sugar until it turns light amber. Add only a small pinch of baking soda, because too much turns the candy bitter. Hot sugar burns badly, so keep children well back.</p>
+          </article>
+          <article class="post">
+            <p class="meta">Studio note</p>
+            <h3>Pinipig, three ways</h3>
+            <p>One bag of pinipig goes a long way. Toast it dry for patbingsu, scatter it on dalgona while it is soft, or fry it in butter for the crunch inside Dubai-style chocolate.</p>
+          </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <strong>K-tamis Dessert Studio</strong>
+    <p>A little K, a little tamis.</p>
+    <ul class="flinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="recipes.html">Recipes</a></li>
+      <li><a href="budgettips.html">Budget tips</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contacts.html">Contacts</a></li>
+    </ul>
+    <small>&copy; 2026 K-tamis &middot; Made in the Philippines</small>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
